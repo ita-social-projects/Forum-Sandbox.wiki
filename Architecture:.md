@@ -23,8 +23,8 @@ Overview of Django Backend:
 ## Authentication and Authorization:
 *The API employs authentication and authorization mechanisms to secure the endpoints. Token-based authentication, for example, is implemented to verify user identities and control access to sensitive information.
 
-##Scalability and Flexibility:
-*The chosen architecture is designed to be scalable, allowing the platform to handle increasing user and content volumes. The modular structure of Django and the RESTful API support flexibility, making it easier to adapt to future changes and feature enhancements.
+## Scalability and Flexibility:
+* The chosen architecture is designed to be scalable, allowing the platform to handle increasing user and content volumes. The modular structure of Django and the RESTful API support flexibility, making it easier to adapt to future changes and feature enhancements.
 
-##Documentation for Developers:
-*Detailed documentation is provided for developers to understand the available API endpoints, request/response formats, and authentication mechanisms. This empowers frontend developers to seamlessly integrate the backend services into the user interface.
+## Documentation for Developers:
+* Detailed documentation is provided for developers to understand the available API endpoints, request/response formats, and authentication mechanisms. This empowers frontend developers to seamlessly integrate the backend services into the user interface.
