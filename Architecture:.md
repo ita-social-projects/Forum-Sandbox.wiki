@@ -51,6 +51,8 @@ Overview of Django Backend:
 
 ## Database:
 * The project uses a relational database, PostgreSQL. Authentication data for operation is specified in the environment files.
+* Specify that the project uses PostgreSQL as its database and list relevant packages:
+    psycopg2 and psycopg2-binary for PostgreSQL interaction.
 * Database schema diagram
 ![db_forum_sandbox](https://github.com/ita-social-projects/Forum-Sandbox/assets/123646984/6a84a3e0-fad2-41ed-80f0-4f4d236d61a4)
 
