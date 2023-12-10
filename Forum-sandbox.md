@@ -58,6 +58,7 @@ Overview of Django Backend:
 * Specify that the project uses PostgreSQL as its database and list relevant packages:
     psycopg2 and psycopg2-binary for PostgreSQL interaction.
 ### Database variables are specified in the file settings.py => PG_DB / PG_USER / PG_PASSWORD / DB_HOST / DB_PORT
+**Example of file .enf and sample.env filling **
 * PG_DB= forum 
 * PG_USER= postgres
 * PG_PASSWORD= postgres
