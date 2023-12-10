@@ -26,5 +26,5 @@ Overview of Django Backend:
 ## Scalability and Flexibility:
 * The chosen architecture is designed to be scalable, allowing the platform to handle increasing user and content volumes. The modular structure of Django and the RESTful API support flexibility, making it easier to adapt to future changes and feature enhancements.
 
-## Documentation for Developers:
+# Documentation for Developers:
 * Detailed documentation is provided for developers to understand the available API endpoints, request/response formats, and authentication mechanisms. This empowers frontend developers to seamlessly integrate the backend services into the user interface.
