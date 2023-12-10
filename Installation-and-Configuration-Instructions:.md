@@ -49,9 +49,3 @@ Users are guided to configure the project through the .env file, including setti
 * #origin hostnames allowed to make cross-site HTTP requests
 * CORS_ORIGIN_WHITELIST=
 
-## Code Documentation:
-Comments and Docstrings:
-Codebase is well-documented with comments and docstrings to enhance readability and understanding.
-
-## Code Structure:
-The code follows a modular structure, with Django apps dedicated to specific features, promoting maintainability and extensibility.
