@@ -31,15 +31,19 @@ Overview of Django Backend:
 
 ### Small tree
 * ├── README.md
+* ├── LICENSE
 * ├── requirements.txt
+* ├── docker-compose.yml
+* ├── Dockerfile
+* ├── .env
 * ├── sample.env
 * ├── manage.py
-* ├── administration
-* ├── authentication
-* ├── forum
-* ├── profiles
-* ├── media
-* │   ├── image
+* ├── administration => Custom Admin Panel
+* ├── authentication => api interface
+* ├── forum-sandbox => Project settings
+* ├── profiles => api interface
+* ├── media => Location of Graphic Content for Frontend
+* │   ├── image 
 * │   ├── logo
-* ├──templates
-* │── static
+* ├──templates => Templates for Custom Administrative Section (HTML)
+* │── static => Admin panel CSS styles
