@@ -1,3 +1,7 @@
+# Introduction:
+## Project Description:
+This project aims to facilitate the collaboration between startups and investors, providing a platform for them to discover and connect with each other. It serves as a business-to-business solution, enabling the exchange of information between startups and potential investors.
+
 ## Architecture:
 Overview of Django Backend:
 * The Django backend serves as the core of the project, leveraging the powerful features of the Django web framework to build a robust and scalable solution. The architecture is designed with a focus on flexibility, security, and seamless communication with the frontend.
