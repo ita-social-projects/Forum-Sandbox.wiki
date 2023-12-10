@@ -29,6 +29,7 @@ Overview of Django Backend:
 # Documentation for Developers:
 * Detailed documentation is provided for developers to understand the available API endpoints, request/response formats, and authentication mechanisms. This empowers frontend developers to seamlessly integrate the backend services into the user interface.
 
+## Django App Structure:
 ### Small tree
 * ├── README.md
 * ├── LICENSE
@@ -47,3 +48,10 @@ Overview of Django Backend:
 * │   ├── logo
 * ├──templates => Templates for Custom Administrative Section (HTML)
 * │── static => Admin panel CSS styles
+
+## Database:
+* The project uses a relational database, PostgreSQL. Authentication data for operation is specified in the environment files.
+* Database schema diagram
+![db_forum_sandbox](https://github.com/ita-social-projects/Forum-Sandbox/assets/123646984/6a84a3e0-fad2-41ed-80f0-4f4d236d61a4)
+
+
