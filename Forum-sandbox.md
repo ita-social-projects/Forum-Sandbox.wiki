@@ -57,7 +57,14 @@ Overview of Django Backend:
 * The project uses a relational database, PostgreSQL. Authentication data for operation is specified in the environment files.
 * Specify that the project uses PostgreSQL as its database and list relevant packages:
     psycopg2 and psycopg2-binary for PostgreSQL interaction.
-* Database schema diagram
+### Database variables are specified in the file settings.py => PG_DB / PG_USER / PG_PASSWORD / DB_HOST / DB_PORT
+* PG_DB= forum 
+* PG_USER= postgres
+* PG_PASSWORD= postgres
+* DB_HOST= localhost
+* DB_PORT= 5432
+ 
+### Database schema diagram
 ![db_forum_sandbox](https://github.com/ita-social-projects/Forum-Sandbox/assets/123646984/6a84a3e0-fad2-41ed-80f0-4f4d236d61a4)
 
 
