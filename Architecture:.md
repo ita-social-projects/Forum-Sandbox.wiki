@@ -28,3 +28,18 @@ Overview of Django Backend:
 
 # Documentation for Developers:
 * Detailed documentation is provided for developers to understand the available API endpoints, request/response formats, and authentication mechanisms. This empowers frontend developers to seamlessly integrate the backend services into the user interface.
+
+Small tree
+├── README.md
+├── requirements.txt
+├── sample.env
+├── manage.py
+├── administration
+├── authentication
+├── forum
+├── profiles
+├── media
+│   ├── image
+│   ├── logo
+├──templates
+│── static
