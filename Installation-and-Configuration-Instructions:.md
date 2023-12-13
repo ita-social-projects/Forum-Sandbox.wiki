@@ -5,17 +5,20 @@ Users can follow a straightforward setup process, including cloning the reposito
 For ease of deployment and development, the project is containerized using Docker. Details on Dockerfile and docker-compose.yml configurations are provided.
 ### **Example when running the backend .env sample.env**
 **PS: Use the provided test values for project-level usernames and high-complexity level keys**
-* #db details
-* SECRET_KEY= 1111
+**#db details**
+* SECRET_KEY= 1111 # During the project implementation, replace it with a sophisticated data hashing mechanism
 * PG_DB= forum
 * PG_USER= postgres
 * PG_PASSWORD= postgres
 * DB_HOST= db
-* DB_PORT= 5432 In case the port is occupied, choose an available port, for example, 55432
+* DB_PORT= 5432
+* DB_PORT_OUT= 55432 # Check if there is a conflict with the setup on port 55432
+
+**#pgadmin user**
 * PGADMIN_EMAIL: admin@admin.com
 * PGADMIN_PASSWORD: 1
 
-* #SMTP
+**#SMTP**
 * EMAIL_BACKEND=django.core.mail.backends.smtp.EmailBackend
 * EMAIL_HOST= someuser@gmail.com
 * EMAIL_PORT= 587
@@ -23,13 +26,20 @@ For ease of deployment and development, the project is containerized using Docke
 * EMAIL_HOST_USER= test@test.com
 * EMAIL_HOST_PASSWORD= test-password
 
+#origin hostnames allowed to make cross-site HTTP requests
+* CORS_ORIGIN_WHITELIST=
+## **Example Docker commands for deploying the project**
+1. docker compose build
+1. docker compose up
+1. docker exec -i forum-sandbox-db-1 psql -U postgres -d forum  < dump_forum.sql
+
 ## Environment Variables (.env):
 Users are guided to configure the project through the .env file, including settings such as database credentials, API keys, and other parameters.
 
 ### **Example when running the backend locally .env **
 **PS: Use the provided test values for project-level usernames and high-complexity level keys**
 * #db details
-* SECRET_KEY= 1111
+* SECRET_KEY= 1111  # During the project implementation, replace it with a sophisticated data hashing mechanism
 * PG_DB= forum
 * PG_USER= postgres
 * PG_PASSWORD= postgres
