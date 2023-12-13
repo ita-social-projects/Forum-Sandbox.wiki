@@ -73,5 +73,5 @@ Users are guided to configure the project through the .env file, including setti
  * psql -U postgres -d forum  < dump_forum.sql
 * **The superuser custom admin panel in dump user = 'test@test.ua' and  password = 'test'**
 * **If "dump_forum.sql" is not used, the next steps when Docker is run:**
-python manage.py makemigrations
-python manage.py migrate 
+* * python manage.py makemigrations
+* * python manage.py migrate 
