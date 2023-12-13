@@ -32,6 +32,7 @@ For ease of deployment and development, the project is containerized using Docke
 1. docker compose build
 1. docker compose up
 1. docker exec -i forum-sandbox-db-1 psql -U postgres -d forum  < dump_forum.sql
+* **The superuser custom admin panel in dump user = 'test@test.ua' and  password = 'test'**
 * **If "dump_forum.sql" is not used, the next steps when Docker is run:**
 1. docker exec -i contener-name-exemple  python manage.py makemigrations
 1. docker exec -i contener-name-exemple  python manage.py migrate
@@ -70,6 +71,7 @@ Users are guided to configure the project through the .env file, including setti
 * PG_PASSWORD= postgres
 2. Db install 
  * psql -U postgres -d forum  < dump_forum.sql
+* **The superuser custom admin panel in dump user = 'test@test.ua' and  password = 'test'**
 * **If "dump_forum.sql" is not used, the next steps when Docker is run:**
 python manage.py makemigrations
 python manage.py migrate 
