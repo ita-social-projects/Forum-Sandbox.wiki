@@ -43,26 +43,26 @@ Users are guided to configure the project through the .env file, including setti
 
 ### **Example when running the backend locally .env **
 **PS: Use the provided test values for project-level usernames and high-complexity level keys**
-* #db details
-* SECRET_KEY= 1111  # During the project implementation, replace it with a sophisticated data hashing mechanism
+**#db details**
+* SECRET_KEY= 1111 # During the project implementation, replace it with a sophisticated data hashing mechanism
 * PG_DB= forum
 * PG_USER= postgres
 * PG_PASSWORD= postgres
-* DB_HOST= localhost
-* DB_PORT= 5432 # Check if there is a conflict with the setup on port 55432
+* DB_HOST= db
+* DB_PORT= 5432
+* DB_PORT_OUT= 5432 # Check if there is a conflict with the setup on port 55432
+
+**#pgadmin user**
 * PGADMIN_EMAIL: admin@admin.com
 * PGADMIN_PASSWORD: 1
 
-* #SMTP
+**#SMTP**
 * EMAIL_BACKEND=django.core.mail.backends.smtp.EmailBackend
 * EMAIL_HOST= someuser@gmail.com
 * EMAIL_PORT= 587
 * EMAIL_USE_TLS= 1
 * EMAIL_HOST_USER= test@test.com
 * EMAIL_HOST_PASSWORD= test-password
-
-* #origin hostnames allowed to make cross-site HTTP requests
-* CORS_ORIGIN_WHITELIST=
 
 # locally setup
 1. Crate db 
