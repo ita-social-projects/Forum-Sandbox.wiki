@@ -1,3 +1,8 @@
+### How to run tests
+- User, run test:
+```shell
+$ python manage.py test
+```
 ## Unit Tests:
 The codebase includes comprehensive unit tests to ensure the reliability and functionality of various components.
 
