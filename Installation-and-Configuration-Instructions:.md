@@ -6,7 +6,7 @@ For ease of deployment and development, the project is containerized using Docke
 ### **Example when running the backend .env sample.env**
 **PS: Use the provided test values for project-level usernames and high-complexity level keys**
 **#db details**
-* SECRET_KEY= 1111 # During the project implementation, replace it with a sophisticated data hashing mechanism
+* SECRET_KEY= key ... # During the project implementation, replace it with a sophisticated data hashing mechanism
 * PG_DB= forum
 * PG_USER= postgres
 * PG_PASSWORD= postgres
@@ -16,7 +16,7 @@ For ease of deployment and development, the project is containerized using Docke
 
 **#pgadmin user**
 * PGADMIN_EMAIL: admin@admin.com
-* PGADMIN_PASSWORD: 1
+* PGADMIN_PASSWORD: key ...
 
 **#SMTP**
 * EMAIL_BACKEND=django.core.mail.backends.smtp.EmailBackend
@@ -44,7 +44,7 @@ Users are guided to configure the project through the .env file, including setti
 ### **Example when running the backend locally .env **
 **PS: Use the provided test values for project-level usernames and high-complexity level keys**
 **#db details**
-* SECRET_KEY= 1111 # During the project implementation, replace it with a sophisticated data hashing mechanism
+* SECRET_KEY= key ... # During the project implementation, replace it with a sophisticated data hashing mechanism
 * PG_DB= forum
 * PG_USER= postgres
 * PG_PASSWORD= postgres
@@ -54,7 +54,7 @@ Users are guided to configure the project through the .env file, including setti
 
 **#pgadmin user**
 * PGADMIN_EMAIL: admin@admin.com
-* PGADMIN_PASSWORD: 1
+* PGADMIN_PASSWORD: key ...
 
 **#SMTP**
 * EMAIL_BACKEND=django.core.mail.backends.smtp.EmailBackend
